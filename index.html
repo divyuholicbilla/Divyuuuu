@@ -1,0 +1,130 @@
+
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#f7dce8">
+<title>A Little Birthday Surprise</title>
+<style>
+:root{--bg:#fff7fa;--card:#fff;--ink:#392b36;--muted:#806d7a;--accent:#d65f91;--accent2:#8c70bd;--line:#f0dce6}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 system-ui;transition:.25s}
+body.dark{--bg:#201b27;--card:#302737;--ink:#fff1f7;--muted:#d2bdcc;--line:#4c3b4c}
+button,input{font:inherit}
+button{cursor:pointer;border:0;border-radius:999px;padding:11px 17px;background:var(--accent);color:white;font-weight:700}
+button.secondary{background:var(--card);color:var(--ink);border:1px solid var(--line)}
+.wrap{max-width:1000px;margin:auto;padding:20px}
+.hero{min-height:92vh;display:grid;place-items:center;text-align:center;position:relative;overflow:hidden;background:radial-gradient(circle at 15% 20%,#ffe1ed,transparent 35%),radial-gradient(circle at 85% 75%,#e9ddff,transparent 35%),var(--bg)}
+.hero-inner{max-width:720px;padding:30px;z-index:1}
+.hero h1{font-family:Georgia,serif;font-size:clamp(2.8rem,9vw,6rem);line-height:1.02;background:linear-gradient(100deg,var(--accent),var(--accent2));background-clip:text;color:transparent;animation:rise 1s both}
+.hero p,.muted{color:var(--muted)}
+.eyebrow,.tag{color:var(--accent);font-size:.75rem;font-weight:800;letter-spacing:.15em;text-transform:uppercase}
+.float{position:absolute;animation:drift 7s ease-in-out infinite;opacity:.55;font-size:25px}
+@keyframes rise{from{opacity:0;transform:translateY(22px)}to{opacity:1;transform:none}}
+@keyframes drift{50%{transform:translateY(-35px) rotate(15deg)}}
+@keyframes pop{from{transform:scale(.7);opacity:0}to{transform:scale(1);opacity:1}}
+.hide{display:none!important}
+.progress{height:5px;background:var(--line);position:sticky;top:0;z-index:20}
+.progress span{display:block;height:100%;width:0;background:linear-gradient(90deg,var(--accent),var(--accent2))}
+.topbar{position:sticky;top:5px;z-index:15;background:var(--bg);border-bottom:1px solid var(--line)}
+.topbar .wrap{display:flex;gap:10px;align-items:center;justify-content:space-between}
+.brand{font-weight:900;color:var(--accent)}
+nav{display:flex;gap:7px;overflow:auto}
+nav a{white-space:nowrap;text-decoration:none;color:var(--muted);font-size:.82rem;padding:7px}
+section{padding:62px 0;scroll-margin-top:65px}
+.section-head{text-align:center;margin-bottom:25px}
+.section-head h2{font:clamp(2rem,5vw,3rem) Georgia,serif;margin:5px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:15px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:20px;box-shadow:0 14px 38px #7c456018}
+.card h3{margin:4px 0 9px}
+.bigquote{font:1.45rem/1.5 Georgia,serif;text-align:center}
+.timeline{border-left:2px solid var(--line);margin:20px 0 20px 12px;padding-left:22px}
+.event{position:relative;margin:0 0 22px}
+.event:before{content:"";position:absolute;left:-29px;top:7px;width:12px;height:12px;border-radius:50%;background:var(--accent)}
+.polaroid{background:white;color:#382b34;padding:10px 10px 28px;box-shadow:0 8px 22px #0002;transform:rotate(var(--r,-2deg));text-align:center}
+.photo{height:150px;background:linear-gradient(135deg,#f8d9e7,#e7def8);display:grid;place-items:center;font-size:2.5rem}
+.polaroid small{display:block;margin-top:10px}
+.actions{display:flex;gap:9px;flex-wrap:wrap;margin-top:14px}
+.note{border:1px dashed var(--accent);border-radius:18px;padding:18px;background:var(--card)}
+.reveal{animation:pop .35s both}
+.jar{display:grid;grid-template-columns:repeat(auto-fit,minmax(100px,1fr));gap:9px}
+.jar button{min-height:65px;background:var(--card);color:var(--ink);border:1px solid var(--line)}
+.quizopt{display:block;width:100%;margin:8px 0;text-align:left;background:var(--card);color:var(--ink);border:1px solid var(--line);border-radius:13px}
+.footer{text-align:center;padding:50px 20px;color:var(--muted)}
+.letter{font:1.12rem/1.9 Georgia,serif;white-space:pre-line}
+.modal{position:fixed;inset:0;background:#17101dcc;display:grid;place-items:center;padding:20px;z-index:50}
+.modal .card{max-width:520px;width:100%}
+.confetti{position:fixed;top:-20px;z-index:60;pointer-events:none;animation:fall 3.5s linear forwards}
+@keyframes fall{to{transform:translateY(110vh) rotate(720deg);opacity:0}}
+input{max-width:100%;padding:10px;border:1px solid var(--line);border-radius:12px;background:var(--bg);color:var(--ink)}
+.small{font-size:.82rem}
+.lockrow{display:flex;gap:8px;flex-wrap:wrap}
+</style>
+</head>
+<body>
+<div class="progress"><span id="progressBar"></span></div>
+<header class="topbar"><div class="wrap">
+<div class="brand">✦ A LITTLE SURPRISE</div>
+<nav>
+<a href="#story">Our story</a><a href="#memories">Memories</a><a href="#fun">Fun zone</a><a href="#future">Someday</a><a href="#letters">Letters</a><a href="#surprises">Surprises</a>
+</nav>
+<button class="secondary" id="themeBtn">☾</button>
+</div></header>
+<main>
+<section class="hero" id="home">
+<span class="float" style="left:8%;top:18%">♡</span>
+<span class="float" style="right:12%;top:24%">✦</span>
+<span class="float" style="left:18%;bottom:18%">♡</span>
+<span class="float" style="right:17%;bottom:15%">✧</span>
+<div class="hero-inner">
+<div class="eyebrow">A tiny corner of the internet, made for you</div>
+<h1 id="heroTitle">Happy Birthday,<br>Bestie!</h1>
+<p id="heroSub">A little scrapbook of laughs, memories, and all the chapters still waiting for us.</p>
+<div class="actions" style="justify-content:center">
+<button id="enterBtn">Open your surprise ✨</button>
+<button class="secondary" id="musicBtn">♫ Play music</button>
+</div>
+<p class="small">Made with friendship, screenshots & a little too much effort.</p>
+</div>
+</section>
+<div id="experience" class="hide">
+<section id="story"><div class="wrap">
+<div class="section-head"><div class="eyebrow">Chapter one</div><h2>How our story began</h2><p>Two people, one chat window, and a friendship that kept growing.</p></div>
+<div class="grid">
+<article class="card"><div class="tag">The beginning</div><h3>How we met</h3><p id="howMet">[Add how you first met online.]</p></article>
+<article class="card"><div class="tag">The first hello</div><h3>Our first conversation</h3><p id="firstChat">[Add a favourite detail from your first conversation.]</p></article>
+<article class="card"><div class="tag">Official status</div><h3>Friendship achievement unlocked</h3><p>Zero IRL meetings. Countless memories. Still going strong. 🏆</p></article>
+</div>
+<div class="card" style="margin-top:16px"><div class="tag">Our timeline</div>
+<div class="timeline">
+<div class="event"><b>The first hello</b><div class="muted">[Date / memory]</div></div>
+<div class="event"><b>When we became besties</b><div class="muted">[Date / memory]</div></div>
+<div class="event"><b>An unforgettable moment</b><div class="muted">[Date / memory]</div></div>
+<div class="event"><b>More chapters to come</b><div class="muted">The story is still being written.</div></div>
+</div></div>
+<div class="grid" style="margin-top:16px">
+<div class="card"><h3>Friendship achievements</h3><p>🏅 Survived each other's nonsense<br>🏅 Built memories from miles away<br>🏅 Kept the conversation going<br>🏅 First-meeting plan: pending</p></div>
+<div class="card"><h3>Zero IRL meetings...</h3><p class="bigquote">...and somehow, so many memories.</p><p class="muted">The first photo together is still waiting to happen.</p></div>
+</div>
+</div></section>
+<section id="memories"><div class="wrap">
+<div class="section-head"><div class="eyebrow">Chapter two</div><h2>The memory archive</h2><p>Our favourite little pieces of chaos.</p></div>
+<div class="grid" id="gallery">
+<div class="polaroid" style="--r:-3deg"><div class="photo">📸</div><small>[Add a favourite photo]</small></div>
+<div class="polaroid" style="--r:2deg"><div class="photo">💬</div><small>[Add a chat screenshot]</small></div>
+<div class="polaroid" style="--r:-1deg"><div class="photo">😂</div><small>[Add an inside joke]</small></div>
+</div>
+<div class="grid" style="margin-top:18px">
+<div class="card"><h3>Funny arguments</h3><p id="arguments">[Add your funniest harmless arguments here.]</p></div>
+<div class="card"><h3>Memes & inside jokes</h3><p id="insideJokes">[Add jokes only you two understand.]</p></div>
+<div class="card"><h3>Voice-note museum</h3><p>Put your favourite voice-note moments here. You can add audio files after personalising the site.</p><audio controls style="width:100%"></audio></div>
+</div>
+<div class="actions"><button class="secondary" id="rememberBtn">Remember this? 👀</button><button class="secondary" id="memoryReveal">Show a random memory</button></div>
+<div class="note hide" id="memoryNote" style="margin-top:12px"></div>
+</div></section>
+</div>
+</main>
+</body>
+  </html>
+  
