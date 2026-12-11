@@ -123,8 +123,341 @@ input{max-width:100%;padding:10px;border:1px solid var(--line);border-radius:12p
 <div class="actions"><button class="secondary" id="rememberBtn">Remember this? 👀</button><button class="secondary" id="memoryReveal">Show a random memory</button></div>
 <div class="note hide" id="memoryNote" style="margin-top:12px"></div>
 </div></section>
+  
+<main id="extraSections">
+<section id="appreciation"><div class="wrap">
+<div class="section-head"><div class="eyebrow">Chapter three</div><h2>Things I appreciate about you</h2></div>
+<div class="grid">
+<div class="card"><h3>10 things I like about you</h3>
+<ol id="tenThings">
+<li>Your personality</li><li>Your sense of humour</li><li>Your honesty</li><li>Your kindness</li><li>Your random conversations</li><li>Your confidence</li><li>Your caring nature</li><li>Your uniqueness</li><li>Your presence</li><li>Simply being you</li>
+</ol></div>
+<div class="card"><h3>20 reasons you're special</h3>
+<div id="twentyReasons">
+<p>01. You make conversations interesting.</p><p>02. You have your own way of making people smile.</p><p>03. You're someone worth appreciating.</p><p>04. Your little habits are memorable.</p><p>05. You bring your own energy.</p><p>06. You can be wonderfully unpredictable.</p><p>07. You make ordinary chats memorable.</p><p>08. You have a personality of your own.</p><p>09. You're more than a contact on a screen.</p><p>10. You make distance feel smaller.</p><p>11. You have a unique sense of humour.</p><p>12. You're capable of making someone's day.</p><p>13. You have your own perspective.</p><p>14. You're a whole collection of stories.</p><p>15. You deserve appreciation.</p><p>16. You make this friendship special.</p><p>17. You're memorable without trying.</p><p>18. You're wonderfully yourself.</p><p>19. There's always something new to learn about you.</p><p>20. Because you're you.</p>
+</div></div>
+<div class="card"><h3>You in five words</h3><p class="bigquote" id="fiveWords">Funny · Caring · Chaotic · Unique · Special</p></div>
+<div class="card"><h3>Things you might not realise about yourself</h3><p id="unnoticed">You may not notice how much your little gestures and ordinary conversations can mean to someone.</p></div>
+<div class="card"><h3>Compliment generator</h3><p id="compliment">Press the button. Your daily appreciation is loading.</p><button id="complimentBtn">Compliment me ✨</button></div>
+</div></div></section>
+
+<section id="fun"><div class="wrap">
+<div class="section-head"><div class="eyebrow">Chapter four</div><h2>The chaos department 😂</h2></div>
+<div class="grid">
+<div class="card"><h3>Official friendship roast</h3><p id="roast">Your talent for being dramatic deserves its own documentary.</p><button class="secondary" id="roastBtn">Roast again</button></div>
+<div class="card"><h3>Bestie personality report</h3><p>Drama level: Unmeasurable<br>Randomness: 100%<br>Conversation skills: Unpredictable<br>Annoying level: Classified 😂</p></div>
+<div class="card"><h3>Friendship awards</h3><p>🏆 Most likely to start nonsense<br>🏆 Best random conversation<br>🏆 Professional mood changer<br>🏆 Lifetime bestie award</p></div>
+<div class="card"><h3>Fake friendship contract</h3><p>I hereby agree to continue sharing memes, tolerating nonsense, and being a loyal bestie.</p><button id="contractBtn">Sign contract ✍️</button><p id="contractResult"></p></div>
+<div class="card"><h3>Bestie court</h3><p>Today's charge: Excessive levels of cuteness and unnecessary drama.</p><button id="courtBtn">Deliver verdict ⚖️</button><p id="verdict"></p></div>
+<div class="card"><h3>Random funny messages</h3><p id="randomMsg">Your bestie has entered the building.</p><button class="secondary" id="randomBtn">Give me another</button></div>
+</div>
+
+<div class="card" style="margin-top:18px">
+<h3>How well do you know me?</h3>
+<p id="quizQuestion">Question 1: What's my favourite type of conversation?</p>
+<div id="quizOptions"></div><p id="quizResult" aria-live="polite"></p>
+<button class="secondary" id="nextQuestion">Next question →</button>
+</div>
+<div class="grid" style="margin-top:18px">
+<div class="card"><h3>Who said this?</h3><p id="whoSaid">"You always do this!"</p><button class="secondary" id="whoBtn">Reveal answer</button><p id="whoAnswer"></p></div>
+<div class="card"><h3>Guess the memory</h3><p>Which memory am I thinking about?</p><input id="guessInput" placeholder="Your guess..."><button id="guessBtn">Check</button><p id="guessResult"></p></div>
+<div class="card"><h3>True or false?</h3><p id="tfQuestion">We became friends without meeting in person.</p><button id="trueBtn">True</button> <button class="secondary" id="falseBtn">False</button><p id="tfResult"></p></div>
+<div class="card"><h3>Friendship compatibility</h3><p>How compatible are our chaotic energies?</p><button id="compatBtn">Calculate (for fun)</button><p id="compatResult"></p></div>
+</div>
+<div class="card" style="margin-top:18px">
+<h3>Hidden-message treasure hunt</h3><p>Find the secret word hidden in our friendship story.</p><input id="secretGuess" placeholder="Enter secret word"><button id="secretBtn">Unlock</button><p id="secretResult"></p>
+</div>
+</div></section>
+
+<section id="future"><div class="wrap">
+<div class="section-head"><div class="eyebrow">Chapter five</div><h2>One day, not just through a screen</h2><p>Our first meeting is still waiting for its chapter.</p></div>
+<div class="card">
+<p class="bigquote">The first hello was online. The next one deserves to be in person.</p>
+<p>Until then, we'll keep collecting stories, sharing laughs, and planning the day we finally meet.</p>
+</div>
+<div class="grid" style="margin-top:16px">
+<div class="card"><h3>Places we'll visit</h3><p id="places">[Add places you both dream of visiting.]</p></div>
+<div class="card"><h3>Things we'll do</h3><p id="activities">Take pictures, eat something delicious, explore a new place, laugh at old chats and make new memories.</p></div>
+<div class="card"><h3>Our first photo</h3><div class="photo" style="height:190px">📷</div><p class="small muted">Reserved for the day we finally meet.</p></div>
+</div>
+<div class="card" style="margin-top:16px">
+<h3>A letter from the future</h3>
+<p class="letter">Dear us,
+
+If you're reading this after finally meeting, I hope you remember how this friendship started.
+
+We had conversations, jokes, silly arguments and memories before we ever stood in the same place.
+
+Here's to the memories we haven't made yet.
+
+— Your past self ❤️</p>
+</div>
+<div class="card" style="margin-top:16px">
+<h3>Our promise wall</h3>
+<ul><li>Keep laughing at our nonsense.</li><li>Keep being honest with each other.</li><li>Keep making memories.</li><li>Finally take that first picture together.</li></ul>
+</div>
+</div></section>
+
+<section id="letters"><div class="wrap">
+<div class="section-head"><div class="eyebrow">Chapter six</div><h2>Things I wish I could say in person</h2></div>
+<div class="card">
+<div class="tag">A personal letter</div>
+<p class="letter" id="personalLetter">Dear bestie,
+
+Happy Birthday!
+
+It's honestly funny how two people can become such good friends without even meeting in person.
+
+I hope this new year brings you countless reasons to smile, new experiences, and everything you've been working towards.
+
+Thank you for all the random conversations, silly arguments, laughs and memories.
+
+No matter how far apart we are right now, I hope we get to look back at this chapter together someday.
+
+Until our first meeting, keep being your wonderfully chaotic self.
+
+Happy Birthday once again!
+
+— Your best friend ❤️</p>
+</div>
+<div class="card" style="margin-top:16px">
+<h3>Thank you for being you</h3>
+<p>Thank you for being part of my everyday conversations and making this friendship what it is.</p>
+</div>
+<div class="card" style="margin-top:16px">
+<h3>A voice message for you 🎙️</h3>
+<p>There's a little something here that words alone can't say.</p>
+<audio controls style="width:100%"></audio>
+<p class="small muted">Add your own recorded birthday wish later.</p>
+</div>
+<div class="card" style="margin-top:16px">
+<h3>A sealed envelope 💌</h3>
+<button id="envelopeBtn">Open your letter</button>
+<p id="envelopeText" class="letter hide">One thing I hope you never forget: you're appreciated, you're important, and I'm genuinely glad our paths crossed. ❤️</p>
+</div>
+</div></section>
+                      </main>
+                                                                             
 </div>
 </main>
+  
+<section id="surprises"><div class="wrap">
+<div class="section-head"><div class="eyebrow">Final chapter</div><h2>Your birthday surprises 🎂</h2><p>There are still a few surprises waiting for you.</p></div>
+
+<div class="grid">
+<div class="card" style="text-align:center">
+<h3>Your digital gift box 🎁</h3>
+<div style="font-size:4rem" id="giftIcon">🎁</div>
+<button id="giftBtn">Unwrap your gift</button>
+<p id="giftText"></p>
+</div>
+<div class="card" style="text-align:center">
+<h3>A virtual birthday cake 🎂</h3>
+<div style="font-size:5rem" id="cake">🎂</div>
+<p>Make a wish and blow out the candles!</p>
+<button id="candleBtn">Blow candles ✨</button>
+<p id="candleText"></p>
+</div>
+<div class="card">
+<h3>Surprise photo reveal</h3>
+<div class="photo" id="surprisePhoto">❔</div>
+<button id="photoBtn">Reveal surprise</button>
+<p id="photoText"></p>
+</div>
+<div class="card">
+<h3>Secret password page 🔐</h3>
+<p>Only you know the password.</p>
+<div class="lockrow"><input id="passwordInput" placeholder="Enter password"><button id="passwordBtn">Unlock</button></div>
+<p id="passwordResult"></p>
+</div>
+</div>
+
+<div class="card" style="margin-top:18px">
+<h3>50 little messages for you 💌</h3>
+<p>Choose a number and open a message.</p>
+<div class="jar" id="messageJar"></div>
+<p class="note" id="jarMessage">Your message will appear here.</p>
+</div>
+
+<div class="card" style="margin-top:18px;text-align:center">
+<h3>Your birthday card</h3>
+<div id="birthdayCard" style="background:linear-gradient(135deg,#ffe0ec,#e8ddff);padding:30px;border-radius:18px;color:#4b3044">
+<div style="font-size:2.5rem">🎂🎀🎉</div>
+<h2>Happy Birthday!</h2>
+<p>To my favourite human and forever bestie.</p>
+<p>May your year be full of happiness, laughter and beautiful memories.</p>
+<p>With lots of friendship ❤️</p>
+</div>
+<button id="downloadCard" style="margin-top:12px">Print / Save birthday card</button>
+</div>
+
+<div class="card" style="margin-top:18px;text-align:center">
+<h3>One last thing...</h3>
+<p class="bigquote">Some friendships don't need a thousand pictures. Sometimes, a thousand conversations are enough.</p>
+<button id="finalBtn">Open the final message ❤️</button>
+<p id="finalMessage" class="hide bigquote">Distance kept us apart, but it never stopped us from making memories. Happy Birthday, bestie. Here's to the day we finally meet. ❤️</p>
+</div>
+</div></section>
+
+<footer class="wrap" style="text-align:center;padding:35px 20px;color:var(--muted)">
+Made with ❤️, memories and friendship.
+<p>End of scrapbook. Beginning of many more memories.</p>
+</footer>
+
+<script>
+const $=id=>document.getElementById(id);
+const show=(id,msg)=>{$(id).textContent=msg;$(id).classList.remove('hide')};
+
+$('enterBtn').onclick=()=>{
+$('experience').classList.remove('hide');
+$('experience').scrollIntoView({behavior:'smooth'});
+document.querySelectorAll('#extraSections section').forEach(s=>s.style.display='block');
+};
+$('themeBtn').onclick=()=>document.body.classList.toggle('dark');
+
+let musicOn=false;
+let audioCtx;
+$('musicBtn').onclick=()=>{
+if(!musicOn){
+try{
+audioCtx=new(window.AudioContext||window.webkitAudioContext)();
+let notes=[261.63,329.63,392,329.63,293.66,349.23,440,392];
+let i=0;
+const play=()=>{
+if(!musicOn)return;
+let osc=audioCtx.createOscillator();
+let gain=audioCtx.createGain();
+osc.frequency.value=notes[i++%notes.length];
+osc.connect(gain);gain.connect(audioCtx.destination);
+gain.gain.setValueAtTime(.04,audioCtx.currentTime);
+gain.gain.exponentialRampToValueAtTime(.001,audioCtx.currentTime+.35);
+osc.start();osc.stop(audioCtx.currentTime+.36);
+setTimeout(play,450);
+};
+musicOn=true;play();
+$('musicBtn').textContent='♫ Stop music';
+}catch(e){$('musicBtn').textContent='Music unavailable';}
+}else{
+musicOn=false;
+if(audioCtx)audioCtx.close();
+$('musicBtn').textContent='♫ Play music';
+}
+};
+
+const compliments=[
+"Your presence makes ordinary days memorable.",
+"Your sense of humour deserves an award.",
+"Never underestimate how special you are.",
+"You have a personality people remember.",
+"You deserve all the happiness coming your way."
+];
+$('complimentBtn').onclick=()=>$('compliment').textContent=compliments[Math.floor(Math.random()*compliments.length)];
+
+const roasts=[
+"Your drama deserves a separate streaming platform.",
+"Your brain has 47 tabs open. None are responding.",
+"You're proof that chaos can have a human form.",
+"Even Google can't explain your logic sometimes.",
+"Your talent for annoying people is impressive."
+];
+$('roastBtn').onclick=()=>$('roast').textContent=roasts[Math.floor(Math.random()*roasts.length)];
+
+$('contractBtn').onclick=()=>$('contractResult').textContent="✍️ Contract signed! Lifetime friendship activated.";
+$('courtBtn').onclick=()=>$('verdict').textContent="GUILTY! Sentence: Lifetime friendship and unlimited memes.";
+const randomMessages=["Breaking news: You're still annoying. ❤️","Reminder: You're someone's favourite notification.","Friendship subscription renewed automatically.","Your daily dose of appreciation has arrived.","Please stop being so dramatically iconic."];
+$('randomBtn').onclick=()=>$('randomMsg').textContent=randomMessages[Math.floor(Math.random()*randomMessages.length)];
+
+$('rememberBtn').onclick=()=>show('memoryNote',"Remember all those random conversations? That's the kind of memory worth keeping. ❤️");
+const memories=["Our first conversation.","That one unforgettable joke.","Our funniest argument.","The random late-night chats.","The day we became besties."];
+$('memoryReveal').onclick=()=>$('memoryNote').textContent=memories[Math.floor(Math.random()*memories.length)];
+
+const questions=[
+{q:"What's my favourite type of conversation?",o:["Random nonsense","Only serious talks","Weather reports"],a:0},
+{q:"What makes our friendship special?",o:["Our shared memories","A competition","Nothing"],a:0},
+{q:"Have we met in person?",o:["Yes","Not yet","Maybe"],a:1}
+];
+let qi=0;
+function renderQuiz(){
+let q=questions[qi];
+$('quizQuestion').textContent=q.q;
+$('quizOptions').innerHTML='';
+q.o.forEach((opt,i)=>{
+let b=document.createElement('button');
+b.className='quizopt';b.textContent=opt;
+b.onclick=()=>{$('quizResult').textContent=i===q.a?"Correct! You know me well. ❤️":"Wrong answer! Try the next one 😂";};
+$('quizOptions').appendChild(b);
+});
+}
+renderQuiz();
+$('nextQuestion').onclick=()=>{qi=(qi+1)%questions.length;renderQuiz();$('quizResult').textContent='';};
+
+$('whoBtn').onclick=()=>$('whoAnswer').textContent="Probably both of us. 😂";
+$('guessBtn').onclick=()=>{
+let v=$('guessInput').value.trim();
+$('guessResult').textContent=v?"Nice guess! Add your real memory answer here.":"Write your guess first.";
+};
+$('trueBtn').onclick=()=>$('tfResult').textContent="Correct! We haven't met in person yet.";
+$('falseBtn').onclick=()=>$('tfResult').textContent="Not quite! Our first meeting is still waiting.";
+$('compatBtn').onclick=()=>$('compatResult').textContent="Compatibility: 100% certified chaos. (Just for fun!)";
+$('secretBtn').onclick=()=>{
+let v=$('secretGuess').value.trim().toLowerCase();
+$('secretResult').textContent=v==="bestie"?"Unlocked! Your secret message: You are appreciated. ❤️":"Not quite. Hint: What do I call you?";
+};
+
+$('envelopeBtn').onclick=()=>{
+$('envelopeText').classList.toggle('hide');
+$('envelopeBtn').textContent=$('envelopeText').classList.contains('hide')?'Open your letter':'Close letter';
+};
+$('giftBtn').onclick=()=>{
+$('giftIcon').textContent='💝';
+$('giftText').textContent="Surprise! Your gift is a collection of memories, laughter and a friendship I truly appreciate.";
+};
+$('candleBtn').onclick=()=>{
+$('cake').textContent='🎂✨';
+$('candleText').textContent="Wish made! May this year bring you wonderful things. ❤️";
+};
+$('photoBtn').onclick=()=>{
+$('surprisePhoto').textContent='❤️';
+$('photoText').textContent="The best photo is still the one we'll take when we finally meet.";
+};
+$('passwordBtn').onclick=()=>{
+$('passwordResult').textContent=$('passwordInput').value.trim().toLowerCase()==="bestie"?"Unlocked! You're my favourite human. ❤️":"Wrong password! Hint: bestie";
+};
+
+const messages=[
+"You're appreciated.","Keep being yourself.","You make chats memorable.","Never stop laughing.","You deserve happiness.",
+"Your friendship matters.","Stay wonderfully weird.","You're one of a kind.","Keep chasing your dreams.","You are enough.",
+"Thanks for the memories.","Your jokes are unforgettable.","You're a good friend.","Keep shining.","More memories await.",
+"Your smile matters.","You're special.","Stay curious.","Never lose your spark.","Keep being chaotic.",
+"You're valued.","You make ordinary days better.","Your kindness matters.","Here's to new beginnings.","Keep dreaming.",
+"You're memorable.","Thank you for being you.","Keep laughing.","You deserve good things.","You're important.",
+"More adventures await.","You're a lovely friend.","Never stop growing.","Your energy is unique.","Stay happy.",
+"You're truly appreciated.","Keep making memories.","You're irreplaceable as a friend.","Here's to our friendship.","You're awesome.",
+"Sending birthday wishes.","Keep smiling.","You're a blessing to this friendship.","Never stop being you.","More jokes ahead.",
+"You're worth celebrating.","Stay amazing.","Happy birthday, bestie.","Our story continues.","See you at our first meeting."
+];
+messages.forEach((m,i)=>{
+let b=document.createElement('button');
+b.textContent=i+1;
+b.onclick=()=>{$('jarMessage').textContent=m;};
+$('messageJar').appendChild(b);
+});
+
+$('downloadCard').onclick=()=>window.print();
+$('finalBtn').onclick=()=>{
+$('finalMessage').classList.remove('hide');
+$('finalMessage').scrollIntoView({behavior:'smooth',block:'center'});
+};
+
+window.onscroll=()=>{
+let h=document.documentElement;
+let max=h.scrollHeight-h.clientHeight;
+$('progressBar').style.width=(max>0?(h.scrollTop/max*100):0)+'%';
+};
+</script>
+</body>
+  </html>
+  
 </body>
   </html>
   
