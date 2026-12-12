@@ -1,463 +1,568 @@
 
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="theme-color" content="#f7dce8">
-<title>A Little Birthday Surprise</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Divyuu's Little Universe 💗</title>
+
 <style>
-:root{--bg:#fff7fa;--card:#fff;--ink:#392b36;--muted:#806d7a;--accent:#d65f91;--accent2:#8c70bd;--line:#f0dce6}
-*{box-sizing:border-box}
-body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 system-ui;transition:.25s}
-body.dark{--bg:#201b27;--card:#302737;--ink:#fff1f7;--muted:#d2bdcc;--line:#4c3b4c}
-button,input{font:inherit}
-button{cursor:pointer;border:0;border-radius:999px;padding:11px 17px;background:var(--accent);color:white;font-weight:700}
-button.secondary{background:var(--card);color:var(--ink);border:1px solid var(--line)}
-.wrap{max-width:1000px;margin:auto;padding:20px}
-.hero{min-height:92vh;display:grid;place-items:center;text-align:center;position:relative;overflow:hidden;background:radial-gradient(circle at 15% 20%,#ffe1ed,transparent 35%),radial-gradient(circle at 85% 75%,#e9ddff,transparent 35%),var(--bg)}
-.hero-inner{max-width:720px;padding:30px;z-index:1}
-.hero h1{font-family:Georgia,serif;font-size:clamp(2.8rem,9vw,6rem);line-height:1.02;background:linear-gradient(100deg,var(--accent),var(--accent2));background-clip:text;color:transparent;animation:rise 1s both}
-.hero p,.muted{color:var(--muted)}
-.eyebrow,.tag{color:var(--accent);font-size:.75rem;font-weight:800;letter-spacing:.15em;text-transform:uppercase}
-.float{position:absolute;animation:drift 7s ease-in-out infinite;opacity:.55;font-size:25px}
-@keyframes rise{from{opacity:0;transform:translateY(22px)}to{opacity:1;transform:none}}
-@keyframes drift{50%{transform:translateY(-35px) rotate(15deg)}}
-@keyframes pop{from{transform:scale(.7);opacity:0}to{transform:scale(1);opacity:1}}
-.hide{display:none!important}
-.progress{height:5px;background:var(--line);position:sticky;top:0;z-index:20}
-.progress span{display:block;height:100%;width:0;background:linear-gradient(90deg,var(--accent),var(--accent2))}
-.topbar{position:sticky;top:5px;z-index:15;background:var(--bg);border-bottom:1px solid var(--line)}
-.topbar .wrap{display:flex;gap:10px;align-items:center;justify-content:space-between}
-.brand{font-weight:900;color:var(--accent)}
-nav{display:flex;gap:7px;overflow:auto}
-nav a{white-space:nowrap;text-decoration:none;color:var(--muted);font-size:.82rem;padding:7px}
-section{padding:62px 0;scroll-margin-top:65px}
-.section-head{text-align:center;margin-bottom:25px}
-.section-head h2{font:clamp(2rem,5vw,3rem) Georgia,serif;margin:5px}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:15px}
-.card{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:20px;box-shadow:0 14px 38px #7c456018}
-.card h3{margin:4px 0 9px}
-.bigquote{font:1.45rem/1.5 Georgia,serif;text-align:center}
-.timeline{border-left:2px solid var(--line);margin:20px 0 20px 12px;padding-left:22px}
-.event{position:relative;margin:0 0 22px}
-.event:before{content:"";position:absolute;left:-29px;top:7px;width:12px;height:12px;border-radius:50%;background:var(--accent)}
-.polaroid{background:white;color:#382b34;padding:10px 10px 28px;box-shadow:0 8px 22px #0002;transform:rotate(var(--r,-2deg));text-align:center}
-.photo{height:150px;background:linear-gradient(135deg,#f8d9e7,#e7def8);display:grid;place-items:center;font-size:2.5rem}
-.polaroid small{display:block;margin-top:10px}
-.actions{display:flex;gap:9px;flex-wrap:wrap;margin-top:14px}
-.note{border:1px dashed var(--accent);border-radius:18px;padding:18px;background:var(--card)}
-.reveal{animation:pop .35s both}
-.jar{display:grid;grid-template-columns:repeat(auto-fit,minmax(100px,1fr));gap:9px}
-.jar button{min-height:65px;background:var(--card);color:var(--ink);border:1px solid var(--line)}
-.quizopt{display:block;width:100%;margin:8px 0;text-align:left;background:var(--card);color:var(--ink);border:1px solid var(--line);border-radius:13px}
-.footer{text-align:center;padding:50px 20px;color:var(--muted)}
-.letter{font:1.12rem/1.9 Georgia,serif;white-space:pre-line}
-.modal{position:fixed;inset:0;background:#17101dcc;display:grid;place-items:center;padding:20px;z-index:50}
-.modal .card{max-width:520px;width:100%}
-.confetti{position:fixed;top:-20px;z-index:60;pointer-events:none;animation:fall 3.5s linear forwards}
-@keyframes fall{to{transform:translateY(110vh) rotate(720deg);opacity:0}}
-input{max-width:100%;padding:10px;border:1px solid var(--line);border-radius:12px;background:var(--bg);color:var(--ink)}
-.small{font-size:.82rem}
-.lockrow{display:flex;gap:8px;flex-wrap:wrap}
+:root {
+  --bg: #211329;
+  --panel: #302039;
+  --pink: #d99ab8;
+  --light: #f3eaf0;
+  --muted: #c4afc8;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html { scroll-behavior: smooth; }
+
+body {
+  background: var(--bg);
+  color: var(--light);
+  font-family: Georgia, serif;
+  overflow-x: hidden;
+}
+
+button {
+  font: inherit;
+  cursor: pointer;
+}
+
+#loader {
+  position: fixed;
+  inset: 0;
+  z-index: 100;
+  background: var(--bg);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 18px;
+  transition: opacity .7s;
+}
+
+.loader-star {
+  color: var(--pink);
+  font-size: 35px;
+  animation: pulse 1.3s infinite;
+}
+
+.progress {
+  width: 170px;
+  height: 3px;
+  background: #59445f;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+#bar {
+  height: 100%;
+  width: 0;
+  background: var(--pink);
+}
+
+#percent {
+  color: var(--muted);
+  font: 12px Arial;
+}
+
+.hero {
+  min-height: 100svh;
+  padding: 30px 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  position: relative;
+  overflow: hidden;
+}
+
+.moon {
+  color: var(--pink);
+  font-size: 35px;
+  margin-bottom: 28px;
+}
+
+.hero h1 {
+  font-size: clamp(30px, 6vw, 58px);
+  font-weight: normal;
+  line-height: 1.35;
+  color: var(--light);
+}
+
+.hero p {
+  color: var(--muted);
+  margin-top: 15px;
+  font: 13px Arial;
+  letter-spacing: 2px;
+}
+
+.enter {
+  margin-top: 40px;
+  border: 1px solid var(--pink);
+  background: transparent;
+  color: var(--light);
+  padding: 15px 25px;
+  border-radius: 30px;
+  line-height: 1.7;
+  transition: .3s;
+}
+
+.enter:hover {
+  background: var(--pink);
+  color: var(--bg);
+  transform: translateY(-3px);
+}
+
+.stars {
+  position: absolute;
+  color: var(--pink);
+  opacity: .55;
+  animation: twinkle 3s infinite alternate;
+}
+
+.s1 { top: 15%; left: 14%; }
+.s2 { top: 25%; right: 15%; animation-delay: 1s; }
+.s3 { bottom: 20%; left: 20%; animation-delay: 2s; }
+.s4 { bottom: 15%; right: 17%; }
+
+@keyframes twinkle {
+  from { opacity: .2; transform: scale(.8); }
+  to { opacity: .8; transform: scale(1.2); }
+}
+
+@keyframes pulse {
+  50% { transform: scale(1.2); opacity: .6; }
+}
+
+#home {
+  display: none;
+  animation: appear 1s ease;
+}
+
+@keyframes appear {
+  from { opacity: 0; transform: scale(.97); }
+  to { opacity: 1; transform: scale(1); }
+}
+
+nav {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  display: flex;
+  justify-content: center;
+  gap: 22px;
+  padding: 17px 10px;
+  background: #211329ed;
+  backdrop-filter: blur(12px);
+  border-bottom: 1px solid #ffffff12;
+  flex-wrap: wrap;
+}
+
+nav a {
+  color: var(--muted);
+  text-decoration: none;
+  font: 12px Arial;
+}
+
+nav a:hover { color: var(--pink); }
+
+section {
+  max-width: 950px;
+  margin: auto;
+  padding: 95px 22px;
+}
+
+.section-heading {
+  text-align: center;
+  margin-bottom: 35px;
+}
+
+.section-heading h2 {
+  font-size: clamp(25px, 5vw, 37px);
+  font-weight: normal;
+  color: var(--pink);
+}
+
+.section-heading p {
+  color: var(--muted);
+  font: 13px Arial;
+  margin-top: 12px;
+}
+
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 17px;
+}
+
+.card {
+  background: var(--panel);
+  border: 1px solid #d99ab822;
+  padding: 28px 22px;
+  border-radius: 16px;
+  min-height: 145px;
+  text-align: left;
+  color: var(--light);
+  transition: .35s;
+  opacity: 0;
+  transform: translateY(15px);
+  animation: cardIn .8s forwards;
+}
+
+.card:nth-child(2) { animation-delay: .15s; }
+.card:nth-child(3) { animation-delay: .3s; }
+
+.card:hover {
+  transform: translateY(-5px);
+  border-color: var(--pink);
+}
+
+.card span {
+  display: block;
+  font-size: 25px;
+  margin-bottom: 17px;
+}
+
+.card h3 {
+  font-size: 19px;
+  font-weight: normal;
+}
+
+.card p {
+  color: var(--muted);
+  font: 12px Arial;
+  margin-top: 9px;
+  line-height: 1.6;
+}
+
+@keyframes cardIn {
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.story-box, .letter-box {
+  background: var(--panel);
+  border: 1px solid #d99ab822;
+  padding: clamp(22px, 5vw, 40px);
+  border-radius: 17px;
+  color: var(--muted);
+  line-height: 1.9;
+  font-size: 15px;
+}
+
+.story-box p { margin-bottom: 18px; }
+.story-box p:last-child { margin-bottom: 0; }
+
+.mini-note {
+  color: var(--pink);
+  font-style: italic;
+}
+
+.placeholder {
+  text-align: center;
+  padding: 35px 15px;
+  border: 1px dashed #d99ab855;
+  border-radius: 15px;
+  color: var(--muted);
+  line-height: 1.8;
+}
+
+.surprises {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 15px;
+}
+
+.surprise {
+  background: var(--panel);
+  border: 1px solid #d99ab822;
+  padding: 30px 15px;
+  border-radius: 15px;
+  text-align: center;
+}
+
+.surprise div { font-size: 35px; }
+.surprise h3 {
+  color: var(--pink);
+  font-weight: normal;
+  margin-top: 14px;
+}
+
+footer {
+  text-align: center;
+  padding: 55px 20px;
+  color: var(--muted);
+  font-size: 13px;
+  border-top: 1px solid #ffffff12;
+}
+
+footer span { color: var(--pink); }
+
+.cat-sticker {
+  position: fixed;
+  bottom: 15px;
+  right: 12px;
+  font-size: 29px;
+  z-index: 8;
+  animation: peek 5s infinite;
+}
+
+@keyframes peek {
+  0%, 80%, 100% { transform: translateX(65px); }
+  85%, 95% { transform: translateX(0); }
+}
+
+@media(max-width: 600px) {
+  nav { gap: 14px; }
+  nav a { font-size: 11px; }
+  section { padding: 72px 18px; }
+  .cards { grid-template-columns: 1fr; }
+}
 </style>
 </head>
+
 <body>
-<div class="progress"><span id="progressBar"></span></div>
-<header class="topbar"><div class="wrap">
-<div class="brand">✦ A LITTLE SURPRISE</div>
+
+<!-- LOADING SCREEN -->
+<div id="loader">
+  <div class="loader-star">✦</div>
+  <div class="progress"><div id="bar"></div></div>
+  <div id="percent">0%</div>
+  <p style="color:#c4afc8;font:12px Arial">
+    Preparing a little universe...
+  </p>
+</div>
+
+<!-- WELCOME SCREEN -->
+<div class="hero" id="welcome">
+  <span class="stars s1">✦</span>
+  <span class="stars s2">✧</span>
+  <span class="stars s3">⋆</span>
+  <span class="stars s4">✦</span>
+
+  <div class="moon">☾</div>
+
+  <h1>HY Mewri<br>Bauni Bacchi!!🥰🖐🏾</h1>
+  <p>A LITTLE UNIVERSE MADE FOR YOU</p>
+
+  <button class="enter" onclick="enterSite()">
+    Hy mewri bauni bacchi<br>
+    Ethe click kar 😤👉🏾
+  </button>
+</div>
+
+<!-- MAIN WEBSITE -->
+<div id="home">
+
 <nav>
-<a href="#story">Our story</a><a href="#memories">Memories</a><a href="#fun">Fun zone</a><a href="#future">Someday</a><a href="#letters">Letters</a><a href="#surprises">Surprises</a>
+  <a href="#home-top">Home</a>
+  <a href="#story">Our Story</a>
+  <a href="#memories">Memories</a>
+  <a href="#about">About You</a>
+  <a href="#surprise">Surprise</a>
+  <a href="#future">Future</a>
 </nav>
-<button class="secondary" id="themeBtn">☾</button>
-</div></header>
-<main>
-<section class="hero" id="home">
-<span class="float" style="left:8%;top:18%">♡</span>
-<span class="float" style="right:12%;top:24%">✦</span>
-<span class="float" style="left:18%;bottom:18%">♡</span>
-<span class="float" style="right:17%;bottom:15%">✧</span>
-<div class="hero-inner">
-<div class="eyebrow">A tiny corner of the internet, made for you</div>
-<h1 id="heroTitle">Happy Birthday,<br>Bestie!</h1>
-<p id="heroSub">A little scrapbook of laughs, memories, and all the chapters still waiting for us.</p>
-<div class="actions" style="justify-content:center">
-<button id="enterBtn">Open your surprise ✨</button>
-<button class="secondary" id="musicBtn">♫ Play music</button>
+
+<div class="hero" id="home-top" style="min-height:75svh">
+  <div class="moon">☾ ✦</div>
+  <h1>Welcome to your<br>little universe.</h1>
+  <p>MADE WITH A LITTLE LOVE & A LOT OF NONSENSE</p>
 </div>
-<p class="small">Made with friendship, screenshots & a little too much effort.</p>
-</div>
+
+<!-- HOMEPAGE OPTIONS -->
+<section>
+  <div class="section-heading">
+    <h2>A few little things...</h2>
+    <p>Some pages are waiting to be opened.</p>
+  </div>
+
+  <div class="cards">
+    <a href="#story" class="card" style="text-decoration:none">
+      <span>📖</span>
+      <h3>Read our story</h3>
+      <p>Where this random little journey began.</p>
+    </a>
+
+    <a href="#memories" class="card" style="text-decoration:none">
+      <span>🌷</span>
+      <h3>Little memories</h3>
+      <p>A collection of moments and messages.</p>
+    </a>
+
+    <a href="#about" class="card" style="text-decoration:none">
+      <span>💌</span>
+      <h3>About you</h3>
+      <p>A few things worth saying.</p>
+    </a>
+  </div>
 </section>
-<div id="experience" class="hide">
-<section id="story"><div class="wrap">
-<div class="section-head"><div class="eyebrow">Chapter one</div><h2>How our story began</h2><p>Two people, one chat window, and a friendship that kept growing.</p></div>
-<div class="grid">
-<article class="card"><div class="tag">The beginning</div><h3>How we met</h3><p id="howMet">[Add how you first met online.]</p></article>
-<article class="card"><div class="tag">The first hello</div><h3>Our first conversation</h3><p id="firstChat">[Add a favourite detail from your first conversation.]</p></article>
-<article class="card"><div class="tag">Official status</div><h3>Friendship achievement unlocked</h3><p>Zero IRL meetings. Countless memories. Still going strong. 🏆</p></article>
-</div>
-<div class="card" style="margin-top:16px"><div class="tag">Our timeline</div>
-<div class="timeline">
-<div class="event"><b>The first hello</b><div class="muted">[Date / memory]</div></div>
-<div class="event"><b>When we became besties</b><div class="muted">[Date / memory]</div></div>
-<div class="event"><b>An unforgettable moment</b><div class="muted">[Date / memory]</div></div>
-<div class="event"><b>More chapters to come</b><div class="muted">The story is still being written.</div></div>
-</div></div>
-<div class="grid" style="margin-top:16px">
-<div class="card"><h3>Friendship achievements</h3><p>🏅 Survived each other's nonsense<br>🏅 Built memories from miles away<br>🏅 Kept the conversation going<br>🏅 First-meeting plan: pending</p></div>
-<div class="card"><h3>Zero IRL meetings...</h3><p class="bigquote">...and somehow, so many memories.</p><p class="muted">The first photo together is still waiting to happen.</p></div>
-</div>
-</div></section>
-<section id="memories"><div class="wrap">
-<div class="section-head"><div class="eyebrow">Chapter two</div><h2>The memory archive</h2><p>Our favourite little pieces of chaos.</p></div>
-<div class="grid" id="gallery">
-<div class="polaroid" style="--r:-3deg"><div class="photo">📸</div><small>[Add a favourite photo]</small></div>
-<div class="polaroid" style="--r:2deg"><div class="photo">💬</div><small>[Add a chat screenshot]</small></div>
-<div class="polaroid" style="--r:-1deg"><div class="photo">😂</div><small>[Add an inside joke]</small></div>
-</div>
-<div class="grid" style="margin-top:18px">
-<div class="card"><h3>Funny arguments</h3><p id="arguments">[Add your funniest harmless arguments here.]</p></div>
-<div class="card"><h3>Memes & inside jokes</h3><p id="insideJokes">[Add jokes only you two understand.]</p></div>
-<div class="card"><h3>Voice-note museum</h3><p>Put your favourite voice-note moments here. You can add audio files after personalising the site.</p><audio controls style="width:100%"></audio></div>
-</div>
-<div class="actions"><button class="secondary" id="rememberBtn">Remember this? 👀</button><button class="secondary" id="memoryReveal">Show a random memory</button></div>
-<div class="note hide" id="memoryNote" style="margin-top:12px"></div>
-</div></section>
-  
-<main id="extraSections">
-<section id="appreciation"><div class="wrap">
-<div class="section-head"><div class="eyebrow">Chapter three</div><h2>Things I appreciate about you</h2></div>
-<div class="grid">
-<div class="card"><h3>10 things I like about you</h3>
-<ol id="tenThings">
-<li>Your personality</li><li>Your sense of humour</li><li>Your honesty</li><li>Your kindness</li><li>Your random conversations</li><li>Your confidence</li><li>Your caring nature</li><li>Your uniqueness</li><li>Your presence</li><li>Simply being you</li>
-</ol></div>
-<div class="card"><h3>20 reasons you're special</h3>
-<div id="twentyReasons">
-<p>01. You make conversations interesting.</p><p>02. You have your own way of making people smile.</p><p>03. You're someone worth appreciating.</p><p>04. Your little habits are memorable.</p><p>05. You bring your own energy.</p><p>06. You can be wonderfully unpredictable.</p><p>07. You make ordinary chats memorable.</p><p>08. You have a personality of your own.</p><p>09. You're more than a contact on a screen.</p><p>10. You make distance feel smaller.</p><p>11. You have a unique sense of humour.</p><p>12. You're capable of making someone's day.</p><p>13. You have your own perspective.</p><p>14. You're a whole collection of stories.</p><p>15. You deserve appreciation.</p><p>16. You make this friendship special.</p><p>17. You're memorable without trying.</p><p>18. You're wonderfully yourself.</p><p>19. There's always something new to learn about you.</p><p>20. Because you're you.</p>
-</div></div>
-<div class="card"><h3>You in five words</h3><p class="bigquote" id="fiveWords">Funny · Caring · Chaotic · Unique · Special</p></div>
-<div class="card"><h3>Things you might not realise about yourself</h3><p id="unnoticed">You may not notice how much your little gestures and ordinary conversations can mean to someone.</p></div>
-<div class="card"><h3>Compliment generator</h3><p id="compliment">Press the button. Your daily appreciation is loading.</p><button id="complimentBtn">Compliment me ✨</button></div>
-</div></div></section>
 
-<section id="fun"><div class="wrap">
-<div class="section-head"><div class="eyebrow">Chapter four</div><h2>The chaos department 😂</h2></div>
-<div class="grid">
-<div class="card"><h3>Official friendship roast</h3><p id="roast">Your talent for being dramatic deserves its own documentary.</p><button class="secondary" id="roastBtn">Roast again</button></div>
-<div class="card"><h3>Bestie personality report</h3><p>Drama level: Unmeasurable<br>Randomness: 100%<br>Conversation skills: Unpredictable<br>Annoying level: Classified 😂</p></div>
-<div class="card"><h3>Friendship awards</h3><p>🏆 Most likely to start nonsense<br>🏆 Best random conversation<br>🏆 Professional mood changer<br>🏆 Lifetime bestie award</p></div>
-<div class="card"><h3>Fake friendship contract</h3><p>I hereby agree to continue sharing memes, tolerating nonsense, and being a loyal bestie.</p><button id="contractBtn">Sign contract ✍️</button><p id="contractResult"></p></div>
-<div class="card"><h3>Bestie court</h3><p>Today's charge: Excessive levels of cuteness and unnecessary drama.</p><button id="courtBtn">Deliver verdict ⚖️</button><p id="verdict"></p></div>
-<div class="card"><h3>Random funny messages</h3><p id="randomMsg">Your bestie has entered the building.</p><button class="secondary" id="randomBtn">Give me another</button></div>
-</div>
+<!-- STORY -->
+<section id="story">
+  <div class="section-heading">
+    <h2>How it all started</h2>
+    <p>One random GC. One random conversation.</p>
+  </div>
 
-<div class="card" style="margin-top:18px">
-<h3>How well do you know me?</h3>
-<p id="quizQuestion">Question 1: What's my favourite type of conversation?</p>
-<div id="quizOptions"></div><p id="quizResult" aria-live="polite"></p>
-<button class="secondary" id="nextQuestion">Next question →</button>
-</div>
-<div class="grid" style="margin-top:18px">
-<div class="card"><h3>Who said this?</h3><p id="whoSaid">"You always do this!"</p><button class="secondary" id="whoBtn">Reveal answer</button><p id="whoAnswer"></p></div>
-<div class="card"><h3>Guess the memory</h3><p>Which memory am I thinking about?</p><input id="guessInput" placeholder="Your guess..."><button id="guessBtn">Check</button><p id="guessResult"></p></div>
-<div class="card"><h3>True or false?</h3><p id="tfQuestion">We became friends without meeting in person.</p><button id="trueBtn">True</button> <button class="secondary" id="falseBtn">False</button><p id="tfResult"></p></div>
-<div class="card"><h3>Friendship compatibility</h3><p>How compatible are our chaotic energies?</p><button id="compatBtn">Calculate (for fun)</button><p id="compatResult"></p></div>
-</div>
-<div class="card" style="margin-top:18px">
-<h3>Hidden-message treasure hunt</h3><p>Find the secret word hidden in our friendship story.</p><input id="secretGuess" placeholder="Enter secret word"><button id="secretBtn">Unlock</button><p id="secretResult"></p>
-</div>
-</div></section>
+  <div class="story-box">
+    <p>Sab kuch ek random Instagram GC se shuru hua tha. 🥹</p>
 
-<section id="future"><div class="wrap">
-<div class="section-head"><div class="eyebrow">Chapter five</div><h2>One day, not just through a screen</h2><p>Our first meeting is still waiting for its chapter.</p></div>
-<div class="card">
-<p class="bigquote">The first hello was online. The next one deserves to be in person.</p>
-<p>Until then, we'll keep collecting stories, sharing laughs, and planning the day we finally meet.</p>
-</div>
-<div class="grid" style="margin-top:16px">
-<div class="card"><h3>Places we'll visit</h3><p id="places">[Add places you both dream of visiting.]</p></div>
-<div class="card"><h3>Things we'll do</h3><p id="activities">Take pictures, eat something delicious, explore a new place, laugh at old chats and make new memories.</p></div>
-<div class="card"><h3>Our first photo</h3><div class="photo" style="height:190px">📷</div><p class="small muted">Reserved for the day we finally meet.</p></div>
-</div>
-<div class="card" style="margin-top:16px">
-<h3>A letter from the future</h3>
-<p class="letter">Dear us,
+    <p>Usko kisi ne randomly GC mein add kar diya tha aur main bhi us time naya-naya tha. Woh anime recommendations maang rahi thi dusro se, aur ab jahan anime ki baat ho rahi ho, wahan main chup rahu? dispossible!!😤🖐🏾</p>
 
-If you're reading this after finally meeting, I hope you remember how this friendship started.
+    <p>Bas phir kya tha, main bhi Convo mein ghus gaya aur usko 30–40 anime ke naam ek hi page par likhkar bhej diye. Handwriting itni gandi thi ki khud mujhe samajh na aaye. 🖐🏾😭</p>
 
-We had conversations, jokes, silly arguments and memories before we ever stood in the same place.
+    <p>Aur phir usne mujhe follow back bhi kar diya! 🥰</p>
 
-Here's to the memories we haven't made yet.
+    <p>do mansik santulan hile hue log pehli baar randomly mile the… Kisko pata tha ki ye random si mulaqat aage chalkar itni special ban jayegi aur hum yahan tak aa jayenge. 😝💗</p>
+  </div>
+</section>
 
-— Your past self ❤️</p>
-</div>
-<div class="card" style="margin-top:16px">
-<h3>Our promise wall</h3>
-<ul><li>Keep laughing at our nonsense.</li><li>Keep being honest with each other.</li><li>Keep making memories.</li><li>Finally take that first picture together.</li></ul>
-</div>
-</div></section>
+<!-- MEMORIES -->
+<section id="memories">
+  <div class="section-heading">
+    <h2>Little memories</h2>
+    <p>More little things to be added here.</p>
+  </div>
 
-<section id="letters"><div class="wrap">
-<div class="section-head"><div class="eyebrow">Chapter six</div><h2>Things I wish I could say in person</h2></div>
-<div class="card">
-<div class="tag">A personal letter</div>
-<p class="letter" id="personalLetter">Dear bestie,
+  <div class="placeholder">
+    🌷 Memory Jar — 50 messages<br>
+    Photos and memories will be added later.
+  </div>
+</section>
 
-Happy Birthday!
+<!-- ABOUT -->
+<section id="about">
+  <div class="section-heading">
+    <h2>It's all about you</h2>
+    <p>A page dedicated to one particular bauni bacchi.</p>
+  </div>
 
-It's honestly funny how two people can become such good friends without even meeting in person.
+  <div class="cards">
+    <div class="card">
+      <span>🎀</span>
+      <h3>Things that remind me of you</h3>
+      <p>Details to be decided later.</p>
+    </div>
+    <div class="card">
+      <span>🌌</span>
+      <h3>Our constellation</h3>
+      <p>A little hidden surprise among the stars.</p>
+    </div>
+    <div class="card">
+      <span>🐈</span>
+      <h3>Random nonsense</h3>
+      <p>Memes, stickers and silly moments.</p>
+    </div>
+  </div>
+</section>
 
-I hope this new year brings you countless reasons to smile, new experiences, and everything you've been working towards.
+<!-- SURPRISE -->
+<section id="surprise">
+  <div class="section-heading">
+    <h2>A little surprise</h2>
+    <p>Three little surprises are waiting.</p>
+  </div>
 
-Thank you for all the random conversations, silly arguments, laughs and memories.
+  <div class="surprises">
+    <div class="surprise">
+      <div>🎁</div>
+      <h3>A little gift</h3>
+    </div>
+    <div class="surprise">
+      <div>💌</div>
+      <h3>A sealed letter</h3>
+    </div>
+    <div class="surprise">
+      <div>🎂</div>
+      <h3>A birthday cake</h3>
+    </div>
+  </div>
+</section>
 
-No matter how far apart we are right now, I hope we get to look back at this chapter together someday.
+<!-- FUTURE -->
+<section id="future">
+  <div class="section-heading">
+    <h2>Until we meet...</h2>
+    <p>Some things are worth looking forward to.</p>
+  </div>
 
-Until our first meeting, keep being your wonderfully chaotic self.
+  <div class="placeholder">
+    ✨ Our future memories are still waiting to happen.
+  </div>
+</section>
 
-Happy Birthday once again!
+<!-- FINAL -->
+<section>
+  <div class="section-heading">
+    <h2>One last thing...</h2>
+    <p>For my favourite bauni bacchi.</p>
+  </div>
 
-— Your best friend ❤️</p>
-</div>
-<div class="card" style="margin-top:16px">
-<h3>Thank you for being you</h3>
-<p>Thank you for being part of my everyday conversations and making this friendship what it is.</p>
-</div>
-<div class="card" style="margin-top:16px">
-<h3>A voice message for you 🎙️</h3>
-<p>There's a little something here that words alone can't say.</p>
-<audio controls style="width:100%"></audio>
-<p class="small muted">Add your own recorded birthday wish later.</p>
-</div>
-<div class="card" style="margin-top:16px">
-<h3>A sealed envelope 💌</h3>
-<button id="envelopeBtn">Open your letter</button>
-<p id="envelopeText" class="letter hide">One thing I hope you never forget: you're appreciated, you're important, and I'm genuinely glad our paths crossed. ❤️</p>
-</div>
-</div></section>
-                      </main>
-                                                                             
-</div>
-</main>
-  
-<section id="surprises"><div class="wrap">
-<div class="section-head"><div class="eyebrow">Final chapter</div><h2>Your birthday surprises 🎂</h2><p>There are still a few surprises waiting for you.</p></div>
+  <div class="letter-box" style="text-align:center">
+    <p>Some random beginnings turn into the most special stories.</p>
+    <br>
+    <p class="mini-note">This little universe is just for you. 💗</p>
+  </div>
+</section>
 
-<div class="grid">
-<div class="card" style="text-align:center">
-<h3>Your digital gift box 🎁</h3>
-<div style="font-size:4rem" id="giftIcon">🎁</div>
-<button id="giftBtn">Unwrap your gift</button>
-<p id="giftText"></p>
-</div>
-<div class="card" style="text-align:center">
-<h3>A virtual birthday cake 🎂</h3>
-<div style="font-size:5rem" id="cake">🎂</div>
-<p>Make a wish and blow out the candles!</p>
-<button id="candleBtn">Blow candles ✨</button>
-<p id="candleText"></p>
-</div>
-<div class="card">
-<h3>Surprise photo reveal</h3>
-<div class="photo" id="surprisePhoto">❔</div>
-<button id="photoBtn">Reveal surprise</button>
-<p id="photoText"></p>
-</div>
-<div class="card">
-<h3>Secret password page 🔐</h3>
-<p>Only you know the password.</p>
-<div class="lockrow"><input id="passwordInput" placeholder="Enter password"><button id="passwordBtn">Unlock</button></div>
-<p id="passwordResult"></p>
-</div>
-</div>
-
-<div class="card" style="margin-top:18px">
-<h3>50 little messages for you 💌</h3>
-<p>Choose a number and open a message.</p>
-<div class="jar" id="messageJar"></div>
-<p class="note" id="jarMessage">Your message will appear here.</p>
-</div>
-
-<div class="card" style="margin-top:18px;text-align:center">
-<h3>Your birthday card</h3>
-<div id="birthdayCard" style="background:linear-gradient(135deg,#ffe0ec,#e8ddff);padding:30px;border-radius:18px;color:#4b3044">
-<div style="font-size:2.5rem">🎂🎀🎉</div>
-<h2>Happy Birthday!</h2>
-<p>To my favourite human and forever bestie.</p>
-<p>May your year be full of happiness, laughter and beautiful memories.</p>
-<p>With lots of friendship ❤️</p>
-</div>
-<button id="downloadCard" style="margin-top:12px">Print / Save birthday card</button>
-</div>
-
-<div class="card" style="margin-top:18px;text-align:center">
-<h3>One last thing...</h3>
-<p class="bigquote">Some friendships don't need a thousand pictures. Sometimes, a thousand conversations are enough.</p>
-<button id="finalBtn">Open the final message ❤️</button>
-<p id="finalMessage" class="hide bigquote">Distance kept us apart, but it never stopped us from making memories. Happy Birthday, bestie. Here's to the day we finally meet. ❤️</p>
-</div>
-</div></section>
-
-<footer class="wrap" style="text-align:center;padding:35px 20px;color:var(--muted)">
-Made with ❤️, memories and friendship.
-<p>End of scrapbook. Beginning of many more memories.</p>
+<footer>
+  Made with <span>♥</span> for Divyuu
+  <br><br>
+  <span>January 5</span>
 </footer>
 
+</div>
+
+<div class="cat-sticker">🐈</div>
+
 <script>
-const $=id=>document.getElementById(id);
-const show=(id,msg)=>{$(id).textContent=msg;$(id).classList.remove('hide')};
+const loader = document.getElementById("loader");
+const bar = document.getElementById("bar");
+const percent = document.getElementById("percent");
 
-$('enterBtn').onclick=()=>{
-$('experience').classList.remove('hide');
-$('experience').scrollIntoView({behavior:'smooth'});
-document.querySelectorAll('#extraSections section').forEach(s=>s.style.display='block');
-};
-$('themeBtn').onclick=()=>document.body.classList.toggle('dark');
+let progress = 0;
 
-let musicOn=false;
-let audioCtx;
-$('musicBtn').onclick=()=>{
-if(!musicOn){
-try{
-audioCtx=new(window.AudioContext||window.webkitAudioContext)();
-let notes=[261.63,329.63,392,329.63,293.66,349.23,440,392];
-let i=0;
-const play=()=>{
-if(!musicOn)return;
-let osc=audioCtx.createOscillator();
-let gain=audioCtx.createGain();
-osc.frequency.value=notes[i++%notes.length];
-osc.connect(gain);gain.connect(audioCtx.destination);
-gain.gain.setValueAtTime(.04,audioCtx.currentTime);
-gain.gain.exponentialRampToValueAtTime(.001,audioCtx.currentTime+.35);
-osc.start();osc.stop(audioCtx.currentTime+.36);
-setTimeout(play,450);
-};
-musicOn=true;play();
-$('musicBtn').textContent='♫ Stop music';
-}catch(e){$('musicBtn').textContent='Music unavailable';}
-}else{
-musicOn=false;
-if(audioCtx)audioCtx.close();
-$('musicBtn').textContent='♫ Play music';
+const loading = setInterval(() => {
+  progress += Math.floor(Math.random() * 7) + 2;
+
+  if (progress >= 100) {
+    progress = 100;
+    clearInterval(loading);
+
+    setTimeout(() => {
+      loader.style.opacity = "0";
+      setTimeout(() => loader.style.display = "none", 700);
+    }, 400);
+  }
+
+  bar.style.width = progress + "%";
+  percent.textContent = progress + "%";
+}, 100);
+
+function enterSite() {
+  const welcome = document.getElementById("welcome");
+  const home = document.getElementById("home");
+
+  welcome.style.transition = "opacity .8s, transform .8s";
+  welcome.style.opacity = "0";
+  welcome.style.transform = "scale(1.05)";
+
+  setTimeout(() => {
+    welcome.style.display = "none";
+    home.style.display = "block";
+    window.scrollTo(0, 0);
+  }, 800);
 }
-};
-
-const compliments=[
-"Your presence makes ordinary days memorable.",
-"Your sense of humour deserves an award.",
-"Never underestimate how special you are.",
-"You have a personality people remember.",
-"You deserve all the happiness coming your way."
-];
-$('complimentBtn').onclick=()=>$('compliment').textContent=compliments[Math.floor(Math.random()*compliments.length)];
-
-const roasts=[
-"Your drama deserves a separate streaming platform.",
-"Your brain has 47 tabs open. None are responding.",
-"You're proof that chaos can have a human form.",
-"Even Google can't explain your logic sometimes.",
-"Your talent for annoying people is impressive."
-];
-$('roastBtn').onclick=()=>$('roast').textContent=roasts[Math.floor(Math.random()*roasts.length)];
-
-$('contractBtn').onclick=()=>$('contractResult').textContent="✍️ Contract signed! Lifetime friendship activated.";
-$('courtBtn').onclick=()=>$('verdict').textContent="GUILTY! Sentence: Lifetime friendship and unlimited memes.";
-const randomMessages=["Breaking news: You're still annoying. ❤️","Reminder: You're someone's favourite notification.","Friendship subscription renewed automatically.","Your daily dose of appreciation has arrived.","Please stop being so dramatically iconic."];
-$('randomBtn').onclick=()=>$('randomMsg').textContent=randomMessages[Math.floor(Math.random()*randomMessages.length)];
-
-$('rememberBtn').onclick=()=>show('memoryNote',"Remember all those random conversations? That's the kind of memory worth keeping. ❤️");
-const memories=["Our first conversation.","That one unforgettable joke.","Our funniest argument.","The random late-night chats.","The day we became besties."];
-$('memoryReveal').onclick=()=>$('memoryNote').textContent=memories[Math.floor(Math.random()*memories.length)];
-
-const questions=[
-{q:"What's my favourite type of conversation?",o:["Random nonsense","Only serious talks","Weather reports"],a:0},
-{q:"What makes our friendship special?",o:["Our shared memories","A competition","Nothing"],a:0},
-{q:"Have we met in person?",o:["Yes","Not yet","Maybe"],a:1}
-];
-let qi=0;
-function renderQuiz(){
-let q=questions[qi];
-$('quizQuestion').textContent=q.q;
-$('quizOptions').innerHTML='';
-q.o.forEach((opt,i)=>{
-let b=document.createElement('button');
-b.className='quizopt';b.textContent=opt;
-b.onclick=()=>{$('quizResult').textContent=i===q.a?"Correct! You know me well. ❤️":"Wrong answer! Try the next one 😂";};
-$('quizOptions').appendChild(b);
-});
-}
-renderQuiz();
-$('nextQuestion').onclick=()=>{qi=(qi+1)%questions.length;renderQuiz();$('quizResult').textContent='';};
-
-$('whoBtn').onclick=()=>$('whoAnswer').textContent="Probably both of us. 😂";
-$('guessBtn').onclick=()=>{
-let v=$('guessInput').value.trim();
-$('guessResult').textContent=v?"Nice guess! Add your real memory answer here.":"Write your guess first.";
-};
-$('trueBtn').onclick=()=>$('tfResult').textContent="Correct! We haven't met in person yet.";
-$('falseBtn').onclick=()=>$('tfResult').textContent="Not quite! Our first meeting is still waiting.";
-$('compatBtn').onclick=()=>$('compatResult').textContent="Compatibility: 100% certified chaos. (Just for fun!)";
-$('secretBtn').onclick=()=>{
-let v=$('secretGuess').value.trim().toLowerCase();
-$('secretResult').textContent=v==="bestie"?"Unlocked! Your secret message: You are appreciated. ❤️":"Not quite. Hint: What do I call you?";
-};
-
-$('envelopeBtn').onclick=()=>{
-$('envelopeText').classList.toggle('hide');
-$('envelopeBtn').textContent=$('envelopeText').classList.contains('hide')?'Open your letter':'Close letter';
-};
-$('giftBtn').onclick=()=>{
-$('giftIcon').textContent='💝';
-$('giftText').textContent="Surprise! Your gift is a collection of memories, laughter and a friendship I truly appreciate.";
-};
-$('candleBtn').onclick=()=>{
-$('cake').textContent='🎂✨';
-$('candleText').textContent="Wish made! May this year bring you wonderful things. ❤️";
-};
-$('photoBtn').onclick=()=>{
-$('surprisePhoto').textContent='❤️';
-$('photoText').textContent="The best photo is still the one we'll take when we finally meet.";
-};
-$('passwordBtn').onclick=()=>{
-$('passwordResult').textContent=$('passwordInput').value.trim().toLowerCase()==="bestie"?"Unlocked! You're my favourite human. ❤️":"Wrong password! Hint: bestie";
-};
-
-const messages=[
-"You're appreciated.","Keep being yourself.","You make chats memorable.","Never stop laughing.","You deserve happiness.",
-"Your friendship matters.","Stay wonderfully weird.","You're one of a kind.","Keep chasing your dreams.","You are enough.",
-"Thanks for the memories.","Your jokes are unforgettable.","You're a good friend.","Keep shining.","More memories await.",
-"Your smile matters.","You're special.","Stay curious.","Never lose your spark.","Keep being chaotic.",
-"You're valued.","You make ordinary days better.","Your kindness matters.","Here's to new beginnings.","Keep dreaming.",
-"You're memorable.","Thank you for being you.","Keep laughing.","You deserve good things.","You're important.",
-"More adventures await.","You're a lovely friend.","Never stop growing.","Your energy is unique.","Stay happy.",
-"You're truly appreciated.","Keep making memories.","You're irreplaceable as a friend.","Here's to our friendship.","You're awesome.",
-"Sending birthday wishes.","Keep smiling.","You're a blessing to this friendship.","Never stop being you.","More jokes ahead.",
-"You're worth celebrating.","Stay amazing.","Happy birthday, bestie.","Our story continues.","See you at our first meeting."
-];
-messages.forEach((m,i)=>{
-let b=document.createElement('button');
-b.textContent=i+1;
-b.onclick=()=>{$('jarMessage').textContent=m;};
-$('messageJar').appendChild(b);
-});
-
-$('downloadCard').onclick=()=>window.print();
-$('finalBtn').onclick=()=>{
-$('finalMessage').classList.remove('hide');
-$('finalMessage').scrollIntoView({behavior:'smooth',block:'center'});
-};
-
-window.onscroll=()=>{
-let h=document.documentElement;
-let max=h.scrollHeight-h.clientHeight;
-$('progressBar').style.width=(max>0?(h.scrollTop/max*100):0)+'%';
-};
 </script>
-</body>
-  </html>
-  
+
 </body>
   </html>
   
